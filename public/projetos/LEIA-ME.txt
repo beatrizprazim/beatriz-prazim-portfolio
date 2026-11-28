@@ -1,1 +1,1 @@
-Adicione capturas reais: 01.webp Teleprompter, 02.webp Spotify, 03.webp Recordar, 04.webp Portfolio Mobile, 05.webp CRUD, 06.webp MyGames. Sem imagem, aparece arte abstrata. Nao inclua dados sensiveis.
+Capturas dos projetos. CRUD: interface web com dados simulados. Barbearia: projeto acadêmico com login e agendamento demonstrativos.
